@@ -11,7 +11,7 @@ export async function POST(request: Request) {
 
   const resp = await openai.chat.completions.create({
     model: "gpt-4o",
-    max_tokens: 4096,
+    max_completion_tokens: 4096,
     messages: [
       {
         role: "system",
